@@ -1,0 +1,27 @@
+# Model configuration
+# Switch the active model by changing `active_model`. Each entry below must
+# match a key registered in src/models/model_factory.py.
+
+active_model: "biobert"
+
+max_seq_length: 128
+num_labels: 5
+
+models:
+  biobert:
+    pretrained_name: "dmis-lab/biobert-v1.1"
+    description: "English-focused biomedical BERT, pretrained on PubMed/PMC."
+
+  mbert:
+    pretrained_name: "bert-base-multilingual-cased"
+    description: "Multilingual BERT baseline for Bangla-English code-mixed text."
+
+  xlmr:
+    pretrained_name: "xlm-roberta-base"
+    description: "XLM-RoBERTa, strong multilingual baseline."
+
+  clinicalbert:
+    pretrained_name: "emilyalsentzer/Bio_ClinicalBERT"
+    description: "English clinical-notes BERT (MIMIC-III), included for comparison."
+
+dropout: 0.1

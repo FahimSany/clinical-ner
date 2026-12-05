@@ -1,0 +1,10 @@
+generic_id,generic_name,slug,monograph_link,drug_class,indication,indication_description,therapeutic_class_description
+31,Adalimumab,adalimumab-31,https://medex.com.bd/attachments/example1,Immunosuppressant,Ulcerative colitis,Disease-modifying antirheumatic biologic used for autoimmune conditions.,Disease-modifying antirheumatic biologic
+10,Acyclovir + Hydrocortisone,acyclovir-hydrocortisone-10,https://medex.com.bd/attachments/example2,Hydrocortisone & Combined preparations,Herpes labialis,Combined antiviral and corticosteroid topical preparation.,Combined antiviral preparation
+9,Acyclovir (Topical),acyclovir-topical-9,https://medex.com.bd/attachments/example3,Topical Antiviral preparations,Sore lips,Topical antiviral cream for herpes simplex lesions.,Topical antiviral preparation
+201,Paracetamol,paracetamol-201,https://medex.com.bd/attachments/example4,Analgesic and Antipyretic,Fever and pain,Analgesic and antipyretic used to relieve mild to moderate pain and fever.,Analgesic and antipyretic
+202,Amoxicillin,amoxicillin-202,https://medex.com.bd/attachments/example5,Penicillin antibiotic,Bacterial infections,Broad-spectrum beta-lactam antibiotic for bacterial infections.,Penicillin antibiotic
+203,Metformin,metformin-203,https://medex.com.bd/attachments/example6,Biguanide antidiabetic,Type 2 diabetes,Oral antidiabetic used to control blood glucose in type 2 diabetes.,Biguanide antidiabetic
+204,Omeprazole,omeprazole-204,https://medex.com.bd/attachments/example7,Proton pump inhibitor,Peptic ulcer disease,Reduces gastric acid secretion for ulcer and reflux management.,Proton pump inhibitor
+205,Cloxacillin,cloxacillin-205,https://medex.com.bd/attachments/example8,Penicillin antibiotic,Bacterial infections,Beta-lactamase resistant penicillin for staphylococcal infections.,Penicillin antibiotic
+206,Bromhexine Hydrochloride,bromhexine-hydrochloride-206,https://medex.com.bd/attachments/example9,Mucolytic,Productive cough,Mucolytic agent that reduces sputum viscosity.,Mucolytic

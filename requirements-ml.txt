@@ -1,0 +1,5 @@
+# Install in addition to requirements.txt; use official PyTorch CUDA wheel if needed.
+torch>=2.6,<3
+transformers>=4.46,<5
+sentencepiece>=0.2,<1
+safetensors>=0.4,<1

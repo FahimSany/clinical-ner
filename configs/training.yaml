@@ -1,0 +1,40 @@
+# Training configuration
+
+seed: 42
+
+optimizer:
+  name: "AdamW"
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+
+scheduler:
+  name: "linear_warmup_decay"
+  warmup_ratio: 0.1
+
+batch_size:
+  train: 16
+  eval: 32
+
+epochs: 5
+
+early_stopping:
+  enabled: true
+  monitor: "eval_f1"
+  patience: 2
+  mode: "max"
+
+loss:
+  # baseline | class_weighted | focal
+  type: "baseline"
+  focal_gamma: 2.0
+
+checkpoint:
+  save_dir: "models/checkpoints"
+  save_best_only: true
+  metric: "eval_f1"
+
+logging:
+  log_dir: "logs"
+  log_every_n_steps: 50
+
+device: "auto" # auto | cpu | cuda

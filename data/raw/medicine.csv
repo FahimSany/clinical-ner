@@ -1,0 +1,11 @@
+brand_id,brand_name,type,slug,dosage_form,generic,strength,manufacturer,package_container,Package Size
+4077,A-Cold,allopathic,a-coldsyrup4-mg5-ml,Syrup,Bromhexine Hydrochloride,4 mg/5 ml,ACME Laboratories Ltd.,100 ml bottle: TK 40.12,NaN
+4006,A-Cof,allopathic,a-cofsyrup10-mg30-mg125-mg5-ml,Syrup,Dextromethorphan + Pseudoephedrine + Triprolidine,(10 mg+30+1.25 mg)/5 ml,ACME Laboratories Ltd.,100 ml bottle: TK 100.00,NaN
+6174,A-Clox,allopathic,a-cloxinjection500-mgvial,Injection,Cloxacillin Sodium,500 mg/vial,ACME Laboratories Ltd.,"500 mg vial: TK 28.43,(5's pack: TK 142.15)",5's pack: TK 142.15
+6173,A-Clox,allopathic,a-cloxinjection250-mgvial,Injection,Cloxacillin Sodium,250 mg/vial,ACME Laboratories Ltd.,"250 mg vial: TK 20.00,(5's pack: TK 100.00)",5's pack: TK 100.00
+1001,Napa,allopathic,napa-tablet500-mg,Tablet,Paracetamol,500 mg,Beximco Pharmaceuticals Ltd.,20's pack: TK 15.00,20's pack
+1002,Napa Extra,allopathic,napa-extra-tablet665-mg,Tablet,Paracetamol,665 mg,Beximco Pharmaceuticals Ltd.,20's pack: TK 25.00,20's pack
+1003,Ace,allopathic,ace-tablet500-mg,Tablet,Paracetamol,500 mg,Square Pharmaceuticals Ltd.,20's pack: TK 15.00,20's pack
+1004,Amoxin,allopathic,amoxin-capsule250-mg,Capsule,Amoxicillin,250 mg,Square Pharmaceuticals Ltd.,10's pack: TK 30.00,10's pack
+1005,Metrolin,allopathic,metrolin-tablet850-mg,Tablet,Metformin,850 mg,Incepta Pharmaceuticals Ltd.,30's pack: TK 120.00,30's pack
+1006,Seclo,allopathic,seclo-capsule20-mg,Capsule,Omeprazole,20 mg,Square Pharmaceuticals Ltd.,14's pack: TK 84.00,14's pack

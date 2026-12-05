@@ -1,0 +1,65 @@
+# Dataset configuration
+# Paths are relative to the project root. Do not hardcode absolute paths in code;
+# always load these via src/utils/config.py.
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  external_dir: "data/external"
+
+annotated_dataset:
+  filename: "Corona2.json"
+  required: true
+  text_field: "text"
+  entities_field: "entities"
+  # Entity dict format expected: {"start": int, "end": int, "label": str}
+  start_field: "start"
+  end_field: "end"
+  label_field: "label"
+  # Labels in the raw dataset that map to our DRUG / DOSAGE tags.
+  # The Corona2.json sample in the Phase-I report only contains "DRUG" labels.
+  label_mapping:
+    DRUG: "DRUG"
+    DOSAGE: "DOSAGE"
+    MEDICINE: "DRUG" # some annotation exports use "Medicine" instead of "DRUG"
+
+reference_datasets:
+  medicine:
+    filename: "medicine.csv"
+    required: true
+    key_column: "brand_name"
+  generic:
+    filename: "generic.csv"
+    required: true
+    key_column: "generic_name"
+  dosage_form:
+    filename: "dosage_form.csv"
+    required: true
+    key_column: "dosage_form_name"
+  drug_class:
+    filename: "drug_class.csv"
+    required: false
+    key_column: "drug_class_name"
+  indication:
+    filename: "indication.csv"
+    required: false
+    key_column: "indication_name"
+  manufacturer:
+    filename: "manufacturer.csv"
+    required: false
+    key_column: "manufacturer_name"
+
+split:
+  train: 0.8
+  validation: 0.1
+  test: 0.1
+  seed: 42
+
+labels:
+  scheme: "BIO"
+  tags:
+    - "O"
+    - "B-DRUG"
+    - "I-DRUG"
+    - "B-DOSAGE"
+    - "I-DOSAGE"

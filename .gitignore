@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+logs/
+# Real text and trained weights must not be accidentally published.
+data/local/*
+!data/local/README.md
+artifacts/*/
+!artifacts/demo/
+!artifacts/demo/model.json
+!artifacts/demo/metrics.json
+*.safetensors
+*.bin
+*.pt
+*.ckpt

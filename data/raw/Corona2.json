@@ -1,0 +1,152 @@
+[
+  {
+    "text": "Take Napa 500mg twice daily after meals.",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DRUG"
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Patient should take Paracetamol 500 mg twice daily.",
+    "entities": [
+      {
+        "start": 20,
+        "end": 31,
+        "label": "DRUG"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Napa 500mg দিনে দুইবার খাবেন.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "DRUG"
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Prescribed Amoxicillin 250mg three times a day for seven days.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 22,
+        "label": "DRUG"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Take Metformin 850mg with breakfast and dinner.",
+    "entities": [
+      {
+        "start": 5,
+        "end": 14,
+        "label": "DRUG"
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "ওষুধ: Ace 500mg, দিনে দুইবার খাবেন.",
+    "entities": [
+      {
+        "start": 6,
+        "end": 9,
+        "label": "DRUG"
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Cloxacillin 500 mg/vial injection administered before surgery.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "DRUG"
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Advise the patient to take Seclo 20mg once daily before breakfast.",
+    "entities": [
+      {
+        "start": 27,
+        "end": 32,
+        "label": "DRUG"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "Bromhexine Hydrochloride syrup 4 mg/5 ml, three times a day.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 24,
+        "label": "DRUG"
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "label": "DOSAGE"
+      }
+    ]
+  },
+  {
+    "text": "রোগীকে Napa Extra 665mg দিনে তিনবার খাওয়ানো হয়েছে।",
+    "entities": [
+      {
+        "start": 7,
+        "end": 17,
+        "label": "DRUG"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "label": "DOSAGE"
+      }
+    ]
+  }
+]

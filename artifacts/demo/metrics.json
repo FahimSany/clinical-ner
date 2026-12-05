@@ -1,0 +1,128 @@
+{
+  "model": "Offline logistic-regression demo (NOT BioBERT)",
+  "scope": "SYNTHETIC TEMPLATE TEST ONLY; not clinical performance",
+  "dataset_sha256": "f6a21e4bb8231bedcd87089a4879533015b123204262f06e9a4c0c761a3cfabc",
+  "seed": 42,
+  "split_stats": {
+    "train": {
+      "records": 415,
+      "tokens": 3392,
+      "tags": {
+        "O": 2147,
+        "B-DRUG": 390,
+        "B-DOSAGE": 351,
+        "I-DOSAGE": 414,
+        "I-DRUG": 90
+      },
+      "entities": {
+        "DRUG": 390,
+        "DOSAGE": 351
+      }
+    },
+    "validation": {
+      "records": 44,
+      "tokens": 354,
+      "tags": {
+        "O": 236,
+        "B-DRUG": 40,
+        "B-DOSAGE": 36,
+        "I-DOSAGE": 42
+      },
+      "entities": {
+        "DRUG": 40,
+        "DOSAGE": 36
+      }
+    },
+    "test": {
+      "records": 71,
+      "tokens": 594,
+      "tags": {
+        "O": 347,
+        "B-DRUG": 70,
+        "I-DRUG": 30,
+        "B-DOSAGE": 63,
+        "I-DOSAGE": 84
+      },
+      "entities": {
+        "DRUG": 70,
+        "DOSAGE": 63
+      }
+    }
+  },
+  "validation": {
+    "metrics": {
+      "overall": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 76,
+        "fp": 0,
+        "fn": 0,
+        "support": 76
+      },
+      "DRUG": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "support": 40
+      },
+      "DOSAGE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 36,
+        "fp": 0,
+        "fn": 0,
+        "support": 36
+      }
+    },
+    "errors": {
+      "type_mismatch": 0,
+      "boundary_error": 0,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "records": 44
+  },
+  "test": {
+    "metrics": {
+      "overall": {
+        "precision": 0.7793103448275862,
+        "recall": 0.849624060150376,
+        "f1": 0.8129496402877697,
+        "tp": 113,
+        "fp": 32,
+        "fn": 20,
+        "support": 133
+      },
+      "DRUG": {
+        "precision": 0.6944444444444444,
+        "recall": 0.7142857142857143,
+        "f1": 0.7042253521126761,
+        "tp": 50,
+        "fp": 22,
+        "fn": 20,
+        "support": 70
+      },
+      "DOSAGE": {
+        "precision": 0.863013698630137,
+        "recall": 1.0,
+        "f1": 0.9264705882352942,
+        "tp": 63,
+        "fp": 10,
+        "fn": 0,
+        "support": 63
+      }
+    },
+    "errors": {
+      "type_mismatch": 0,
+      "boundary_error": 20,
+      "false_positive": 12,
+      "false_negative": 0
+    },
+    "records": 71
+  }
+}

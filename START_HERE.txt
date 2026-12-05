@@ -1,0 +1,9 @@
+CLINICAL PRESCRIPTION INTELLIGENCE — FYDP PROJECT
+
+1. Extract this ZIP completely. Install Python 3.10–3.12.
+2. On Windows, double-click run_app.bat. The first run needs internet to install dependencies.
+3. Open http://localhost:8501. Choose Offline demo and click Analyze prescription.
+4. Read README.md for the Bangladesh public dataset download and annotation-review instructions.
+5. For actual BioBERT training, open Train_BioBERT_Colab.ipynb or run the documented training command on a GPU-enabled computer.
+
+The included offline model is already trained on generated synthetic data, NOT BioBERT. BioBERT training requires the reviewed real data and external pretrained weights. No real clinical results are claimed. See docs/VERIFICATION.md.

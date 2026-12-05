@@ -1,0 +1,13 @@
+# UI + offline demo; Python 3.10–3.12 recommended
+streamlit>=1.38,<2
+pandas>=2.0,<3
+numpy>=1.26,<3
+regex>=2024.5
+rapidfuzz>=3.9,<4
+scikit-learn>=1.4,<2
+pytest>=8,<10
+# Graphviz is rendered by Streamlit in the browser; Python wrapper required.
+graphviz>=0.20,<1
+
+# Local image loading and OCR preprocessing
+Pillow>=10.4,<13

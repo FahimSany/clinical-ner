@@ -1,0 +1,6 @@
+drug_class_id,drug_class_name,slug,generics_count
+21,Anaphylaxis,anaphylaxis-21,1
+68,Intracellular antibiotic,intracellular-antibiotic-68,1
+648,Glycopeptide,glycopeptide-648,1
+64,Fourth generation Cephalosporins,fourth-generation-cephalosporins-64,2
+63,First generation Cephalosporins,first-generation-cephalosporins-63,4

@@ -1,0 +1,11 @@
+dosage_form_id,dosage_form_name,slug,brand_names_count
+38,Capsule (Sustained Release),capsule-sustained-release-38,65
+109,Capsule (Modified Release),capsule-modified-release-109,36
+80,Capsule (Extended Release),capsule-extended-release-80,9
+60,Capsule (Delayed Release),capsule-delayed-release-60,438
+82,Capsule (Controlled Release),capsule-controlled-release-82,4
+1,Tablet,tablet-1,1520
+2,Syrup,syrup-2,340
+3,Injection,injection-3,610
+4,Capsule,capsule-4,890
+5,Suspension,suspension-5,150

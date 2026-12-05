@@ -1,0 +1,17 @@
+{
+  "raw_record_count": 10,
+  "valid_record_count": 10,
+  "invalid_record_count": 0,
+  "invalid_record_errors": [],
+  "bio_record_count": 10,
+  "total_entities_dropped_in_bio_conversion": 0,
+  "total_tokens": 96,
+  "tag_distribution": {
+    "O": 66,
+    "B-DRUG": 10,
+    "B-DOSAGE": 10,
+    "I-DOSAGE": 8,
+    "I-DRUG": 2
+  },
+  "output_path": "/home/claude/clinical-ner/data/processed/bio_dataset.jsonl"
+}
